@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snap+</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: grid;
+      place-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    button {
+      padding: 16px 28px;
+      font-size: 18px;
+      border: 0;
+      border-radius: 14px;
+      background: #fffc00;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <button id="btn">کردنەوەی سناپ</button>
+  <audio id="snd" src="sound.mp3" loop></audio>
+  <script>
+    const btn = document.getElementById('btn');
+    const snd = document.getElementById('snd');
+    btn.addEventListener('click', () => {
+      snd.volume = 1.0;
+      snd.play();
+      btn.textContent = '😂';
+    });
+  </script>
+</body>
+</html>
